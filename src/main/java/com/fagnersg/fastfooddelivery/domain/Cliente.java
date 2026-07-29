@@ -9,6 +9,7 @@ import java.util.List;
 import java.util.Objects;
 
 @Entity
+@Table(name = "FFD_DB")
 public class Cliente {
 
     @Id
